@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#121212">
+
+    <!-- Header Section -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="24dp"
+        android:text="Utility Dashboard"
+        android:textColor="#00E5FF"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:gravity="center" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scrollbarThumbVertical="@null">
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="2"
+            android:padding="12dp"
+            android:alignmentMode="alignMargins">
+
+            <!-- 1. Torch -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardTorch"
+                style="@style/DashboardCard"
+                android:layout_width="0dp"
+                android:layout_height="140dp"
+                android:layout_columnWeight="1">
+                <LinearLayout style="@style/DashboardCardInner">
+                    <ImageView style="@style/DashboardIcon" android:src="@android:drawable/ic_menu_camera" app:tint="#00E5FF" />
+                    <TextView style="@style/DashboardText" android:text="Torch Toggle" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- 2. Wi-Fi -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardWifi"
+                style="@style/DashboardCard"
+                android:layout_width="0dp"
+                android:layout_height="140dp"
+                android:layout_columnWeight="1">
+                <LinearLayout style="@style/DashboardCardInner">
+                    <ImageView style="@style/DashboardIcon" android:src="@android:drawable/ic_menu_share" app:tint="#00E5FF" />
+                    <TextView style="@style/DashboardText" android:text="Wi-Fi Settings" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- 3. Bluetooth -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardBluetooth"
+                style="@style/DashboardCard"
+                android:layout_width="0dp"
+                android:layout_height="140dp"
+                android:layout_columnWeight="1">
+                <LinearLayout style="@style/DashboardCardInner">
+                    <ImageView style="@style/DashboardIcon" android:src="@android:drawable/stat_sys_data_bluetooth" app:tint="#00E5FF" />
+                    <TextView style="@style/DashboardText" android:text="Bluetooth" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- 4. Calculator -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardCalculator"
+                style="@style/DashboardCard"
+                android:layout_width="0dp"
+                android:layout_height="140dp"
+                android:layout_columnWeight="1">
+                <LinearLayout style="@style/DashboardCardInner">
+                    <ImageView style="@style/DashboardIcon" android:src="@android:drawable/ic_menu_edit" app:tint="#00E5FF" />
+                    <TextView style="@style/DashboardText" android:text="Calculator" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- 5. Music -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardMusic"
+                style="@style/DashboardCard"
+                android:layout_width="0dp"
+                android:layout_height="140dp"
+                android:layout_columnWeight="1">
+                <LinearLayout style="@style/DashboardCardInner">
+                    <ImageView style="@style/DashboardIcon" android:src="@android:drawable/ic_media_play" app:tint="#00E5FF" />
+                    <TextView style="@style/DashboardText" android:text="Music Player" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- 6. Game -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardGame"
+                style="@style/DashboardCard"
+                android:layout_width="0dp"
+                android:layout_height="140dp"
+                android:layout_columnWeight="1">
+                <LinearLayout style="@style/DashboardCardInner">
+                    <ImageView style="@style/DashboardIcon" android:src="@android:drawable/ic_menu_help" app:tint="#00E5FF" />
+                    <TextView style="@style/DashboardText" android:text="Tic Tac Toe" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- 7. Camera (NEW) -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/btnCamera"
+                style="@style/DashboardCard"
+                android:layout_width="0dp"
+                android:layout_height="140dp"
+                android:layout_columnWeight="1">
+                <LinearLayout style="@style/DashboardCardInner">
+                    <ImageView style="@style/DashboardIcon" android:src="@android:drawable/ic_menu_camera" app:tint="#00E5FF" />
+                    <TextView style="@style/DashboardText" android:text="Camera" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- 8. Hardware Monitor (NEW) -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/btnHardware"
+                style="@style/DashboardCard"
+                android:layout_width="0dp"
+                android:layout_height="140dp"
+                android:layout_columnWeight="1">
+                <LinearLayout style="@style/DashboardCardInner">
+                    <ImageView style="@style/DashboardIcon" android:src="@android:drawable/ic_menu_info_details" app:tint="#00E5FF" />
+                    <TextView style="@style/DashboardText" android:text="Hardware" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- 9. OCR Scanner (NEW) -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/btnOcr"
+                style="@style/DashboardCard"
+                android:layout_width="0dp"
+                android:layout_height="140dp"
+                android:layout_columnWeight="1">
+                <LinearLayout style="@style/DashboardCardInner">
+                    <ImageView style="@style/DashboardIcon" android:src="@android:drawable/ic_menu_search" app:tint="#00E5FF" />
+                    <TextView style="@style/DashboardText" android:text="OCR Scanner" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- 10. Habits (NEW) -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/btnHabits"
+                style="@style/DashboardCard"
+                android:layout_width="0dp"
+                android:layout_height="140dp"
+                android:layout_columnWeight="1">
+                <LinearLayout style="@style/DashboardCardInner">
+                    <ImageView style="@style/DashboardIcon" android:src="@android:drawable/ic_menu_today" app:tint="#00E5FF" />
+                    <TextView style="@style/DashboardText" android:text="Habit Tracker" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- 11. Stopwatch (NEW) -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/btnStopwatch"
+                style="@style/DashboardCard"
+                android:layout_width="0dp"
+                android:layout_height="140dp"
+                android:layout_columnWeight="1">
+                <LinearLayout style="@style/DashboardCardInner">
+                    <ImageView style="@style/DashboardIcon" android:src="@android:drawable/ic_menu_recent_history" app:tint="#00E5FF" />
+                    <TextView style="@style/DashboardText" android:text="Stopwatch" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Logout -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardLogout"
+                style="@style/DashboardCard"
+                android:layout_width="0dp"
+                android:layout_height="140dp"
+                android:layout_columnWeight="1">
+                <LinearLayout style="@style/DashboardCardInner">
+                    <ImageView style="@style/DashboardIcon" android:src="@android:drawable/ic_lock_power_off" app:tint="#FF5252" />
+                    <TextView style="@style/DashboardText" android:text="Logout" android:textColor="#FF5252" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+        </GridLayout>
+    </ScrollView>
+
+</LinearLayout>
