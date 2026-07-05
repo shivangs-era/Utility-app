@@ -170,57 +170,7 @@ High precision stopwatch using:
 
 ---
 
-# 📱 Screenshots
 
-> *(Replace these placeholders with actual screenshots.)*
-
-### Dashboard
-
-```md
-![Dashboard](images/dashboard.png)
-```
-
-### Login
-
-```md
-![Login](images/login.png)
-```
-
-### Calculator
-
-```md
-![Calculator](images/calculator.png)
-```
-
-### OCR Scanner
-
-```md
-![OCR](images/ocr.png)
-```
-
-### Habit Tracker
-
-```md
-![Habit Tracker](images/habit.png)
-```
-
-### Music Player
-
-```md
-![Music Player](images/music.png)
-```
-
-### Hardware Monitor
-
-```md
-![Hardware](images/hardware.png)
-```
-
-### Stopwatch
-
-```md
-![Stopwatch](images/stopwatch.png)
-```
 
 ---
 
